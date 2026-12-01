@@ -27,6 +27,6 @@ pod 'SenseMARSEffects', :path => '../SenseMARSEffects-CocoaPods'
 
 ## 平台
 
-| iOS | Xcode | 真机 | 模拟器 |
+| main 分支 iOS 部署目标 | Xcode | 真机 | 模拟器 |
 | --- | --- | --- | --- |
-| 12.0+ | 15.3+ | arm64 | x86_64 |
+| 9.0+ | 15.3+ | arm64 | x86_64 |
