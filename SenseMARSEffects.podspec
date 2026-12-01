@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'SenseMARSEffects'
-  s.version = '9.10.1'
+  s.version = '9.10.1.1'
   s.summary = 'SenseMARS Effects OpenGL ES SDK for iOS.'
   s.homepage = 'https://github.com/SoftSugar-Inc/SenseMARSEffects-CocoaPods'
   s.author = 'SoftSugar'
